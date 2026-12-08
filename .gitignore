@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Arquivos gerados ao rodar o projeto (recriados pelo demo.py)
+sales.jsonl
+batch_view.json
+kappa_view.json
+*.tmp
